@@ -1,0 +1,25 @@
+[Unit]
+Description=SAIG 25 AIGC Label & Copyright Checker AI Proxy (127.0.0.1:4225)
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/saig25
+Environment=NODE_ENV=production
+Environment=SAIG25_PORT=4225
+Environment=SAIG25_HOST=127.0.0.1
+Environment=SAIG25_ALLOWED_HOSTS=saig25.103.233.254.236.nip.io,103.233.254.236:8125,103.233.254.236,127.0.0.1:8125,localhost:8125
+Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+EnvironmentFile=-/etc/saig25.env
+ExecStart=/usr/bin/node /opt/saig25/deploy/server.mjs
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

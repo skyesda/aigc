@@ -1,0 +1,7 @@
+dist/
+node_modules/
+.vite/
+package-lock.json
+public/ocr/
+public/samples/
+deploy/关键截图/

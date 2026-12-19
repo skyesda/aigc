@@ -1,0 +1,25 @@
+# 依赖与构建产物
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# 本地环境变量与密钥（真实 Key 不入库，模板见 deploy/saig25.env.example）
+.env
+.env.*
+!.env.example
+deploy/saig25.env
+*.local
+*.key
+*.pem
+
+# 日志与系统临时文件
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# 编辑器与工具
+.idea/
+.vscode/*
+!.vscode/extensions.json

@@ -1,0 +1,25 @@
+{
+  "name": "saig25-aigc-label-copyright-checker",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --use-system-ca --use-env-proxy ./node_modules/vite/bin/vite.js --host 127.0.0.1 --port 5180",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "node --use-system-ca --use-env-proxy ./node_modules/vite/bin/vite.js preview --host 127.0.0.1 --port 4173",
+    "test": "tsx tests/meta.test.ts"
+  },
+  "dependencies": {
+    "@paddleocr/paddleocr-js": "^0.4.2",
+    "onnxruntime-web": "1.24.3",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vue-tsc": "^3.4.3"
+  }
+}
